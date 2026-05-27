@@ -47,3 +47,6 @@ UniEquip Mobile solves this by:
 - **Backend:** Firebase Cloud Firestore  
 - **Tools:** Android Studio, Gradle  
 
+## 📄 Documentation
+
+- [View Project Report](docs/Report.pdf)
